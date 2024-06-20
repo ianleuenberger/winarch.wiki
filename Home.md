@@ -3,6 +3,7 @@
 
 Welcome to the winarch wiki!
 
+WINARCH IS NOT OCCASITED WITH MICROSOFT AT ALL!
 winarch alpha is coming on June 21 2024 At 2:00 PM
 
 Here Is 4 things About winarch!
