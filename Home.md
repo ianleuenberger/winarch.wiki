@@ -1,5 +1,7 @@
-Welcome to the winarch wiki!
 
+(https://github.com/ianleuenberger/winarch/assets/170845660/135048d4-88c5-4c74-8ace-75f5262d03fb)
+Welcome to the winarch wiki!
+winarch alpha is coming on June 21 2024 At 2:00 PM
 Here Is 4 things About winarch!
 
 1: winarch is plug and play!
