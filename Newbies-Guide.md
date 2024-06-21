@@ -1,3 +1,6 @@
+
+![Add a heading(2)](https://github.com/ianleuenberger/winarch/assets/170845660/e1fe0bd0-4bb1-4021-ae43-83783108da4d)
+
 Welcome To WinArch The Distro That Can Make Linux Easy For Beginners!
  To install a arch app Type: sudo pacman -S [APPLICATION NAME]
 
